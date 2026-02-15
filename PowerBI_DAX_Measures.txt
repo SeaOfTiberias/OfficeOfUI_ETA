@@ -1,0 +1,338 @@
+/* ============================================================================
+   Power BI DAX Measures for UI Tax Performance Dashboard
+   Copy and paste these into Power BI Desktop
+   ============================================================================ */
+
+-- ============================================================================
+-- BASIC MEASURES
+-- ============================================================================
+
+-- Overall Performance Score
+Overall Performance Score = 
+AVERAGE(FactPerformance[PerformanceScore])
+
+-- State Value Average
+State Value = 
+AVERAGE(FactPerformance[StateValue])
+
+-- National Average
+National Average = 
+AVERAGE(FactPerformance[NationalValue])
+
+-- Variance from National
+Variance from National = 
+AVERAGE(FactPerformance[VarianceFromNational])
+
+
+-- ============================================================================
+-- CATEGORY SCORES
+-- ============================================================================
+
+-- Collections Score
+Collections Score = 
+CALCULATE(
+    AVERAGE(FactPerformance[PerformanceScore]),
+    DimMeasure[MeasureCategory] = "Collections"
+)
+
+-- Field Audits Score
+Field Audits Score = 
+CALCULATE(
+    AVERAGE(FactPerformance[PerformanceScore]),
+    DimMeasure[MeasureCategory] = "Field Audits"
+)
+
+-- Report Delinquency Score
+Report Delinquency Score = 
+CALCULATE(
+    AVERAGE(FactPerformance[PerformanceScore]),
+    DimMeasure[MeasureCategory] = "Report Delinquency"
+)
+
+-- Status Determination Score
+Status Determination Score = 
+CALCULATE(
+    AVERAGE(FactPerformance[PerformanceScore]),
+    DimMeasure[MeasureCategory] = "Status Determination"
+)
+
+
+-- ============================================================================
+-- RANKINGS
+-- ============================================================================
+
+-- National Rank
+National Rank = 
+RANKX(
+    ALL(DimState[StateName]),
+    [Overall Performance Score],
+    ,
+    DESC,
+    DENSE
+)
+
+-- Category Rank
+Category Rank = 
+RANKX(
+    ALL(DimState[StateName]),
+    CALCULATE([Overall Performance Score]),
+    ,
+    DESC,
+    DENSE
+)
+
+-- Total States
+Total States = 
+DISTINCTCOUNT(DimState[StateKey])
+
+
+-- ============================================================================
+-- PERFORMANCE STATUS
+-- ============================================================================
+
+-- Performance Status (Text)
+Performance Status = 
+SWITCH(
+    TRUE(),
+    [Overall Performance Score] >= 80, "Strong",
+    [Overall Performance Score] >= 60, "Moderate",
+    "Needs Improvement"
+)
+
+-- Performance Status Color
+Performance Status Color = 
+SWITCH(
+    [Performance Status],
+    "Strong", "#28a745",        -- Green
+    "Moderate", "#ffc107",      -- Yellow
+    "Needs Improvement", "#dc3545"  -- Red
+)
+
+-- Category Status
+Category Status = 
+VAR CategoryScore = [Overall Performance Score]
+RETURN
+SWITCH(
+    TRUE(),
+    CategoryScore >= 80, "🟢 Strong",
+    CategoryScore >= 60, "🟡 Moderate",
+    "🔴 Needs Attention"
+)
+
+
+-- ============================================================================
+-- TREND ANALYSIS
+-- ============================================================================
+
+-- Previous Quarter Score
+Previous Quarter Score = 
+CALCULATE(
+    [Overall Performance Score],
+    DATEADD(DimDate[QuarterStartDate], -1, QUARTER)
+)
+
+-- Quarter over Quarter Change
+QoQ Change = 
+[Overall Performance Score] - [Previous Quarter Score]
+
+-- QoQ Change %
+QoQ Change % = 
+DIVIDE(
+    [QoQ Change],
+    [Previous Quarter Score],
+    0
+)
+
+-- Trend Direction
+Trend Direction = 
+SWITCH(
+    TRUE(),
+    [QoQ Change] > 0, "↑ Improving",
+    [QoQ Change] < 0, "↓ Declining",
+    "→ Stable"
+)
+
+
+-- ============================================================================
+-- BENCHMARKING
+-- ============================================================================
+
+-- Above National Average Count
+Measures Above National = 
+CALCULATE(
+    COUNTROWS(FactPerformance),
+    FactPerformance[VarianceFromNational] > 0
+)
+
+-- Below National Average Count
+Measures Below National = 
+CALCULATE(
+    COUNTROWS(FactPerformance),
+    FactPerformance[VarianceFromNational] < 0
+)
+
+-- % Above National
+% Above National = 
+DIVIDE(
+    [Measures Above National],
+    COUNTROWS(FactPerformance),
+    0
+)
+
+-- Regional Average
+Regional Average = 
+CALCULATE(
+    [Overall Performance Score],
+    ALLEXCEPT(DimState, DimState[Region])
+)
+
+-- vs Regional Average
+vs Regional Average = 
+[Overall Performance Score] - [Regional Average]
+
+
+-- ============================================================================
+-- TOP/BOTTOM PERFORMERS
+-- ============================================================================
+
+-- Is Top 5
+Is Top 5 = 
+[National Rank] <= 5
+
+-- Is Bottom 5
+Is Bottom 5 = 
+[National Rank] > [Total States] - 5
+
+-- Performance Tier
+Performance Tier = 
+SWITCH(
+    TRUE(),
+    [Is Top 5], "Top 5",
+    [Is Bottom 5], "Bottom 5",
+    "Middle"
+)
+
+
+-- ============================================================================
+-- MEASURE COUNTS
+-- ============================================================================
+
+-- Total Measures
+Total Measures = 
+COUNTROWS(FactPerformance)
+
+-- Measures by Category
+Measures in Category = 
+CALCULATE(
+    COUNTROWS(FactPerformance),
+    ALLEXCEPT(DimMeasure, DimMeasure[MeasureCategory])
+)
+
+-- Strong Measures (80+)
+Strong Measures = 
+CALCULATE(
+    COUNTROWS(FactPerformance),
+    FactPerformance[PerformanceScore] >= 80
+)
+
+-- Weak Measures (<60)
+Weak Measures = 
+CALCULATE(
+    COUNTROWS(FactPerformance),
+    FactPerformance[PerformanceScore] < 60
+)
+
+
+-- ============================================================================
+-- CONDITIONAL FORMATTING
+-- ============================================================================
+
+-- Score Color (for conditional formatting)
+Score Color = 
+SWITCH(
+    TRUE(),
+    [Overall Performance Score] >= 80, 1,  -- Green
+    [Overall Performance Score] >= 60, 2,  -- Yellow
+    3  -- Red
+)
+
+-- Variance Color
+Variance Color = 
+SWITCH(
+    TRUE(),
+    [Variance from National] > 5, 1,   -- Significantly above
+    [Variance from National] > -5, 2,  -- Near average
+    3  -- Significantly below
+)
+
+
+-- ============================================================================
+-- TIME INTELLIGENCE
+-- ============================================================================
+
+-- Latest Quarter
+Latest Quarter = 
+CALCULATE(
+    [Overall Performance Score],
+    LASTDATE(DimDate[QuarterStartDate])
+)
+
+-- Year to Date Average
+YTD Average = 
+CALCULATE(
+    [Overall Performance Score],
+    DATESYTD(DimDate[QuarterStartDate])
+)
+
+-- Same Quarter Last Year
+SQLY Score = 
+CALCULATE(
+    [Overall Performance Score],
+    SAMEPERIODLASTYEAR(DimDate[QuarterStartDate])
+)
+
+-- Year over Year Change
+YoY Change = 
+[Overall Performance Score] - [SQLY Score]
+
+
+-- ============================================================================
+-- TOOLTIPS
+-- ============================================================================
+
+-- Detailed Tooltip
+Performance Tooltip = 
+"State: " & SELECTEDVALUE(DimState[StateName]) & UNICHAR(10) &
+"Score: " & FORMAT([Overall Performance Score], "0.0") & UNICHAR(10) &
+"Rank: #" & [National Rank] & " of " & [Total States] & UNICHAR(10) &
+"Status: " & [Performance Status]
+
+-- Category Tooltip
+Category Tooltip = 
+"Category: " & SELECTEDVALUE(DimMeasure[MeasureCategory]) & UNICHAR(10) &
+"Score: " & FORMAT([Overall Performance Score], "0.0") & UNICHAR(10) &
+"Measures: " & [Measures in Category] & UNICHAR(10) &
+"vs National: " & FORMAT([Variance from National], "+0.0;-0.0")
+
+
+-- ============================================================================
+-- USAGE NOTES
+-- ============================================================================
+
+/*
+To use these measures in Power BI:
+
+1. Connect to SQL Server (SPN-SQL01/UI_PBI_ADDITIONAL_TEXT)
+2. Import FactPerformance and dimension tables
+3. Go to "Modeling" tab → "New Measure"
+4. Copy and paste the DAX code above
+5. Use measures in your visualizations
+
+Recommended Visuals:
+- Card: Overall Performance Score, National Rank
+- Gauge: Category Scores (with min=0, max=100, target=80)
+- Bar Chart: State rankings
+- Line Chart: Trends over time
+- Table: Detailed metrics with conditional formatting
+- Map: Geographic performance distribution
+*/

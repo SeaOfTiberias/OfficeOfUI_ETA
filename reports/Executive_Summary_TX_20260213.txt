@@ -1,0 +1,55 @@
+====================================================================================================
+EXECUTIVE SUMMARY: Texas Unemployment Insurance Tax Performance
+Report Date: February 13, 2026
+Reporting Period: 2025 Q3
+====================================================================================================
+
+OVERALL PERFORMANCE
+----------------------------------------------------------------------------------------------------
+Overall Score:              59.0/100
+National Ranking:           #2 out of 7 states
+Region:                     South
+
+CATEGORY PERFORMANCE SCORES
+----------------------------------------------------------------------------------------------------
+Collections                      50.3/100  [NEEDS ATTENTION]
+Field Audits                     42.7/100  [CRITICAL]
+Report Delinquency               62.9/100  [NEEDS ATTENTION]
+Status Determination             80.0/100  [STRONG]
+
+TOP 5 STRENGTHS
+----------------------------------------------------------------------------------------------------
+Measure                                                           Score       Rank     vs National
+----------------------------------------------------------------------------------------------------
+Contributions Past Due for 12 Months                               72.6         #1           -6.3%
+Contributions declared Uncollectable                               60.4         #1           -0.2%
+Reimbursing Reports Filled Timely                                  64.6         #1           +2.3%
+Reimbursing Reports Secured                                        63.6         #1           +1.8%
+Successor Status Determination 180 days                           100.0         #1          +25.2%
+
+TOP 5 AREAS FOR IMPROVEMENT
+----------------------------------------------------------------------------------------------------
+Measure                                                           Score       Rank     vs National
+----------------------------------------------------------------------------------------------------
+Effective Audit Measure Total Score                                31.8         #7           -9.1%
+Total Wages Audited (Factor 3)                                     48.6         #7           -0.7%
+Contributions Past Due for 6 Months or less                         5.6         #6          +22.2%
+Reimbursement Paid Timely                                           0.0         #6          -99.8%
+Reimbursements Past Due for 6 Months or less                        9.2         #6          +20.4%
+
+REGIONAL COMPARISON (South)
+----------------------------------------------------------------------------------------------------
+State                            Overall Score   Regional Rank
+----------------------------------------------------------------------------------------------------
+>>> Texas                                 59.0 #             1
+    Alabama                               56.8 #             2
+    South Carolina                        50.2 #             3
+    North Carolina                        45.9 #             4
+    Maryland                              42.2 #             5
+
+KEY INSIGHTS & RECOMMENDATIONS
+----------------------------------------------------------------------------------------------------
+  • [!] Overall performance is MODERATE. Focus on improvement areas below.
+  • [+] Top 5 national performer - consider sharing best practices.
+
+====================================================================================================

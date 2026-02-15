@@ -1,0 +1,55 @@
+====================================================================================================
+EXECUTIVE SUMMARY: Maryland Unemployment Insurance Tax Performance
+Report Date: February 13, 2026
+Reporting Period: 2025 Q3
+====================================================================================================
+
+OVERALL PERFORMANCE
+----------------------------------------------------------------------------------------------------
+Overall Score:              42.2/100
+National Ranking:           #7 out of 7 states
+Region:                     South
+
+CATEGORY PERFORMANCE SCORES
+----------------------------------------------------------------------------------------------------
+Collections                      39.3/100  [CRITICAL]
+Field Audits                     53.6/100  [NEEDS ATTENTION]
+Report Delinquency               40.3/100  [CRITICAL]
+Status Determination             35.5/100  [CRITICAL]
+
+TOP 5 STRENGTHS
+----------------------------------------------------------------------------------------------------
+Measure                                                           Score       Rank     vs National
+----------------------------------------------------------------------------------------------------
+Reimbursements Past Due for 6 Months or less                      100.0         #1          -33.1%
+Contributions Past Due for over 15 Months                          75.8         #2           -7.9%
+Average Number of Misclassified Employees Detected per Audit (Factor 4)       58.4         #2           -0.8%
+Effective Audit Measure Total Score                                44.0         #2           -3.0%
+Total Wages Audited (Factor 3)                                     61.4         #2           +0.7%
+
+TOP 5 AREAS FOR IMPROVEMENT
+----------------------------------------------------------------------------------------------------
+Measure                                                           Score       Rank     vs National
+----------------------------------------------------------------------------------------------------
+Reimbursements Past Due for 12 Months                              35.0         #7           +7.5%
+Reimbursements Past Due for 15 Months                              38.2         #7           +5.9%
+Reimbursements Past Due for over 15 Months                         27.4         #7          +11.3%
+Reimbursements declared Uncollectible                              19.0         #7          +15.5%
+Contributory Reports Filled Timely                                 34.0         #7           -8.0%
+
+REGIONAL COMPARISON (South)
+----------------------------------------------------------------------------------------------------
+State                            Overall Score   Regional Rank
+----------------------------------------------------------------------------------------------------
+    Texas                                 59.0 #             1
+    Alabama                               56.8 #             2
+    South Carolina                        50.2 #             3
+    North Carolina                        45.9 #             4
+>>> Maryland                              42.2 #             5
+
+KEY INSIGHTS & RECOMMENDATIONS
+----------------------------------------------------------------------------------------------------
+  • [-] Overall performance is CRITICAL. Immediate action required.
+  • [-] Bottom 5 national performer - benchmark against top states.
+
+====================================================================================================

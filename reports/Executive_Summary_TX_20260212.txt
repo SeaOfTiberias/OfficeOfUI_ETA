@@ -1,0 +1,52 @@
+====================================================================================================
+EXECUTIVE SUMMARY: Texas Unemployment Insurance Tax Performance
+Report Date: February 12, 2026
+Reporting Period: 2025 Q2
+====================================================================================================
+
+OVERALL PERFORMANCE
+----------------------------------------------------------------------------------------------------
+Overall Score:              59.9/100
+National Ranking:           #2 out of 4 states
+Region:                     South
+
+CATEGORY PERFORMANCE SCORES
+----------------------------------------------------------------------------------------------------
+Collections                      53.4/100  [NEEDS ATTENTION]
+Field Audits                     44.0/100  [CRITICAL]
+Report Delinquency               62.0/100  [NEEDS ATTENTION]
+Status Determination             80.0/100  [STRONG]
+
+TOP 5 STRENGTHS
+----------------------------------------------------------------------------------------------------
+Measure                                                           Score       Rank     vs National
+----------------------------------------------------------------------------------------------------
+Contributions Past Due for 9 Months                                73.0         #1           -6.5%
+Contributions declared Uncollectable                               62.8         #1           -1.4%
+Reimbursements declared Uncollectible                              61.6         #1           -0.8%
+Reimbursing Reports Filled Timely                                  63.8         #1           +1.9%
+Reimbursing Reports Secured                                        63.2         #1           +1.6%
+
+TOP 5 AREAS FOR IMPROVEMENT
+----------------------------------------------------------------------------------------------------
+Measure                                                           Score       Rank     vs National
+----------------------------------------------------------------------------------------------------
+Average Number of Misclassified Employees Detected per Audit (Factor 4)       43.4         #4           -3.3%
+Effective Audit Measure Total Score                                30.0         #4          -10.0%
+Contributions Past Due for 6 Months or less                         6.8         #3          +21.6%
+Contributions Past Due for over 15 Months                          81.0         #3          -10.5%
+Reimbursements Past Due for 6 Months or less                       27.2         #3          +11.4%
+
+REGIONAL COMPARISON (South)
+----------------------------------------------------------------------------------------------------
+State                            Overall Score   Regional Rank
+----------------------------------------------------------------------------------------------------
+>>> Texas                                 59.9 #             1
+    North Carolina                        45.6 #             2
+
+KEY INSIGHTS & RECOMMENDATIONS
+----------------------------------------------------------------------------------------------------
+  • [!] Overall performance is MODERATE. Focus on improvement areas below.
+  • [+] Top 5 national performer - consider sharing best practices.
+
+====================================================================================================

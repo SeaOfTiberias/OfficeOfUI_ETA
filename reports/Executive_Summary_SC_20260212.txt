@@ -1,0 +1,54 @@
+====================================================================================================
+EXECUTIVE SUMMARY: South Carolina Unemployment Insurance Tax Performance
+Report Date: February 12, 2026
+Reporting Period: 2025 Q1
+====================================================================================================
+
+OVERALL PERFORMANCE
+----------------------------------------------------------------------------------------------------
+Overall Score:              49.4/100
+National Ranking:           #4 out of 6 states
+Region:                     South
+
+CATEGORY PERFORMANCE SCORES
+----------------------------------------------------------------------------------------------------
+Collections                      50.8/100  [NEEDS ATTENTION]
+Field Audits                     44.1/100  [CRITICAL]
+Report Delinquency               57.5/100  [NEEDS ATTENTION]
+Status Determination             45.0/100  [CRITICAL]
+
+TOP 5 STRENGTHS
+----------------------------------------------------------------------------------------------------
+Measure                                                           Score       Rank     vs National
+----------------------------------------------------------------------------------------------------
+Reimbursement Paid Timely                                          95.6         #1          +17.8%
+Reimbursements declared Uncollectible                              63.4         #1           -1.7%
+Unpaid Reimbursements Due                                          75.0         #1           -7.5%
+Employers Audited (Factor 1)                                       60.6         #1           +0.3%
+Contributory Reports Secured                                       71.8         #1           +5.9%
+
+TOP 5 AREAS FOR IMPROVEMENT
+----------------------------------------------------------------------------------------------------
+Measure                                                           Score       Rank     vs National
+----------------------------------------------------------------------------------------------------
+Contributions Paid Timely                                           0.0         #6          -35.1%
+Contributions declared Uncollectable                               34.0         #6           +8.0%
+Reimbursements Past Due for 9 Months                               29.4         #6          +10.3%
+Unpaid Contributions Due                                            5.4         #6          +22.3%
+Average Number of Misclassified Employees Detected per Audit (Factor 4)       40.2         #6           -4.9%
+
+REGIONAL COMPARISON (South)
+----------------------------------------------------------------------------------------------------
+State                            Overall Score   Regional Rank
+----------------------------------------------------------------------------------------------------
+    Texas                                 59.9 #             1
+>>> South Carolina                        49.4 #             2
+    North Carolina                        45.6 #             3
+    Maryland                              44.9 #             4
+
+KEY INSIGHTS & RECOMMENDATIONS
+----------------------------------------------------------------------------------------------------
+  • [-] Overall performance is CRITICAL. Immediate action required.
+  • [+] Top 5 national performer - consider sharing best practices.
+
+====================================================================================================

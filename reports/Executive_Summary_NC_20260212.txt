@@ -1,0 +1,52 @@
+====================================================================================================
+EXECUTIVE SUMMARY: North Carolina Unemployment Insurance Tax Performance
+Report Date: February 12, 2026
+Reporting Period: 2025 Q2
+====================================================================================================
+
+OVERALL PERFORMANCE
+----------------------------------------------------------------------------------------------------
+Overall Score:              45.6/100
+National Ranking:           #4 out of 4 states
+Region:                     South
+
+CATEGORY PERFORMANCE SCORES
+----------------------------------------------------------------------------------------------------
+Collections                      48.1/100  [CRITICAL]
+Field Audits                     46.9/100  [CRITICAL]
+Report Delinquency               54.3/100  [NEEDS ATTENTION]
+Status Determination             33.1/100  [CRITICAL]
+
+TOP 5 STRENGTHS
+----------------------------------------------------------------------------------------------------
+Measure                                                           Score       Rank     vs National
+----------------------------------------------------------------------------------------------------
+Contributions Past Due for 12 Months                               72.8         #1           -6.4%
+Contributions Past Due for 15 Months                               80.0         #1          -10.0%
+Contributions Past Due for over 15 Months                          92.8         #1          -16.4%
+Contributions declared Uncollectable                               62.8         #1           -1.4%
+Reimbursements Past Due for 12 Months                              70.0         #1           -5.0%
+
+TOP 5 AREAS FOR IMPROVEMENT
+----------------------------------------------------------------------------------------------------
+Measure                                                           Score       Rank     vs National
+----------------------------------------------------------------------------------------------------
+Contributions Paid Timely                                          17.8         #4          -16.1%
+Contributions Past Due for 6 Months or less                         0.0         #4          +38.0%
+Reimbursement Paid Timely                                           0.0         #4         -145.9%
+Reimbursements Past Due for 6 Months or less                        0.0         #4          +28.2%
+Reimbursements declared Uncollectible                              43.8         #4           +3.1%
+
+REGIONAL COMPARISON (South)
+----------------------------------------------------------------------------------------------------
+State                            Overall Score   Regional Rank
+----------------------------------------------------------------------------------------------------
+    Texas                                 59.9 #             1
+>>> North Carolina                        45.6 #             2
+
+KEY INSIGHTS & RECOMMENDATIONS
+----------------------------------------------------------------------------------------------------
+  • [-] Overall performance is CRITICAL. Immediate action required.
+  • [+] Top 5 national performer - consider sharing best practices.
+
+====================================================================================================

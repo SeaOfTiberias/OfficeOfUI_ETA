@@ -1,0 +1,51 @@
+====================================================================================================
+EXECUTIVE SUMMARY: Ohio Unemployment Insurance Tax Performance
+Report Date: February 12, 2026
+Reporting Period: 2025 Q2
+====================================================================================================
+
+OVERALL PERFORMANCE
+----------------------------------------------------------------------------------------------------
+Overall Score:              51.3/100
+National Ranking:           #3 out of 4 states
+Region:                     Midwest
+
+CATEGORY PERFORMANCE SCORES
+----------------------------------------------------------------------------------------------------
+Collections                      54.3/100  [NEEDS ATTENTION]
+Field Audits                     47.4/100  [CRITICAL]
+Report Delinquency               59.8/100  [NEEDS ATTENTION]
+Status Determination             43.7/100  [CRITICAL]
+
+TOP 5 STRENGTHS
+----------------------------------------------------------------------------------------------------
+Measure                                                           Score       Rank     vs National
+----------------------------------------------------------------------------------------------------
+Contributions Past Due for 6 Months or less                        21.8         #2          +14.1%
+Contributions Past Due for 9 Months                                70.4         #2           -5.2%
+Contributions Past Due for over 15 Months                          84.8         #2          -12.4%
+Reimbursements Past Due for 6 Months or less                       50.4         #2           -0.2%
+Reimbursements Past Due for 9 Months                               60.6         #2           -0.3%
+
+TOP 5 AREAS FOR IMPROVEMENT
+----------------------------------------------------------------------------------------------------
+Measure                                                           Score       Rank     vs National
+----------------------------------------------------------------------------------------------------
+Contributions Past Due for 15 Months                               37.2         #4           +6.4%
+Contributions declared Uncollectable                               62.2         #4           -1.1%
+Reimbursements Past Due for 15 Months                              54.4         #4           +2.8%
+Contributory Reports Resolved                                      59.0         #4           -0.5%
+New Status Determination 180 days                                  57.2         #4           -1.4%
+
+REGIONAL COMPARISON (Midwest)
+----------------------------------------------------------------------------------------------------
+State                            Overall Score   Regional Rank
+----------------------------------------------------------------------------------------------------
+>>> Ohio                                  51.3 #             1
+
+KEY INSIGHTS & RECOMMENDATIONS
+----------------------------------------------------------------------------------------------------
+  • [!] Overall performance is MODERATE. Focus on improvement areas below.
+  • [+] Top 5 national performer - consider sharing best practices.
+
+====================================================================================================

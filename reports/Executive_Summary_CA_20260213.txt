@@ -1,0 +1,51 @@
+====================================================================================================
+EXECUTIVE SUMMARY: California Unemployment Insurance Tax Performance
+Report Date: February 13, 2026
+Reporting Period: 2025 Q3
+====================================================================================================
+
+OVERALL PERFORMANCE
+----------------------------------------------------------------------------------------------------
+Overall Score:              61.1/100
+National Ranking:           #1 out of 7 states
+Region:                     West
+
+CATEGORY PERFORMANCE SCORES
+----------------------------------------------------------------------------------------------------
+Collections                      58.4/100  [NEEDS ATTENTION]
+Field Audits                     58.8/100  [NEEDS ATTENTION]
+Report Delinquency               44.6/100  [CRITICAL]
+Status Determination             82.8/100  [STRONG]
+
+TOP 5 STRENGTHS
+----------------------------------------------------------------------------------------------------
+Measure                                                           Score       Rank     vs National
+----------------------------------------------------------------------------------------------------
+Contributions Paid Timely                                          62.0         #1           +1.0%
+Contributions Past Due for 6 Months or less                       100.0         #1          -21.5%
+Contributions declared Uncollectable                               60.4         #1           -0.2%
+Average Number of Misclassified Employees Detected per Audit (Factor 4)       71.2         #1           +5.6%
+Effective Audit Measure Total Score                                67.0         #1           +3.5%
+
+TOP 5 AREAS FOR IMPROVEMENT
+----------------------------------------------------------------------------------------------------
+Measure                                                           Score       Rank     vs National
+----------------------------------------------------------------------------------------------------
+Contributions Past Due for 12 Months                               48.2         #7           +5.9%
+Contributions Past Due for 15 Months                               42.0         #7           +4.0%
+Contributions Past Due for 9 Months                                29.8         #7          +10.1%
+Reimbursing Reports Filled Timely                                  27.4         #7          -11.3%
+Reimbursing Reports Resolved                                       22.6         #7          -13.7%
+
+REGIONAL COMPARISON (West)
+----------------------------------------------------------------------------------------------------
+State                            Overall Score   Regional Rank
+----------------------------------------------------------------------------------------------------
+>>> California                            61.1 #             1
+
+KEY INSIGHTS & RECOMMENDATIONS
+----------------------------------------------------------------------------------------------------
+  • [!] Overall performance is MODERATE. Focus on improvement areas below.
+  • [+] Top 5 national performer - consider sharing best practices.
+
+====================================================================================================
